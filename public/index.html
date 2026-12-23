@@ -49,7 +49,7 @@ header .btn{min-height:40px;padding:8px 16px;font-size:15px}
 </style>
 <header><div class="wrap">
   <a class="logo" href="#topo" aria-label="Adailson Baesso Engenharia"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M99.38 53.00 L109.68 54.36 L109.68 65.64 L99.38 67.00 L99.02 68.81 L98.57 70.60 L98.04 72.36 L97.43 74.10 L96.74 75.81 L95.98 77.48 L103.51 84.64 L96.88 93.77 L87.75 88.81 L86.39 90.06 L84.98 91.24 L83.51 92.36 L82.00 93.41 L80.43 94.39 L78.83 95.29 L80.72 105.51 L69.99 108.99 L65.51 99.62 L63.68 99.83 L61.84 99.96 L60.00 100.00 L58.16 99.96 L56.32 99.83 L54.49 99.62 L50.01 108.99 L39.28 105.51 L41.17 95.29 L39.57 94.39 L38.00 93.41 L36.49 92.36 L35.02 91.24 L33.61 90.06 L32.25 88.81 L23.12 93.77 L16.49 84.64 L24.02 77.48 L23.26 75.81 L22.57 74.10 L21.96 72.36 L21.43 70.60 L20.98 68.81 L20.62 67.00 L10.32 65.64 L10.32 54.36 L20.62 53.00 L20.98 51.19 L21.43 49.40 L21.96 47.64 L22.57 45.90 L23.26 44.19 L24.02 42.52 L16.49 35.36 L23.12 26.23 L32.25 31.19 L33.61 29.94 L35.02 28.76 L36.49 27.64 L38.00 26.59 L39.57 25.61 L41.17 24.71 L39.28 14.49 L50.01 11.01 L54.49 20.38 L56.32 20.17 L58.16 20.04 L60.00 20.00 L61.84 20.04 L63.68 20.17 L65.51 20.38 L69.99 11.01 L80.72 14.49 L78.83 24.71 L80.43 25.61 L82.00 26.59 L83.51 27.64 L84.98 28.76 L86.39 29.94 L87.75 31.19 L96.88 26.23 L103.51 35.36 L95.98 42.52 L96.74 44.19 L97.43 45.90 L98.04 47.64 L98.57 49.40 L99.02 51.19 Z" class="g"/><circle cx="60" cy="60" r="30" fill="#F8931F"/><path d="M45.00 45.00 L75.00 45.00 L75.00 51.00 L63.50 51.00 L63.50 69.00 L75.00 69.00 L75.00 75.00 L45.00 75.00 L45.00 69.00 L56.50 69.00 L56.50 51.00 L45.00 51.00 Z" fill="#ffffff"/></svg><span>Adailson Baesso<small>ENGENHARIA</small></span></a>
-  <nav><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#obras">Obras</a><a href="#processo">Como trabalho</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+  <nav><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#portfolio">Projetos</a><a href="#processo">Como trabalho</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
   <a class="btn" href="https://wa.me/5517991648013?text=Ol%C3%A1%20Adailson%2C%20gostaria%20de%20um%20or%C3%A7amento%20de%20projeto." target="_blank" rel="noopener">WhatsApp</a>
 </div></header>
 
@@ -74,6 +74,7 @@ header .btn{min-height:40px;padding:8px 16px;font-size:15px}
     <p>Cálculo estrutural, modelagem 3D e pranchas de fabricação para galpões, coberturas, mezaninos e estruturas industriais. Você recebe tudo pronto para orçar, fabricar e montar.</p>
     <div class="cta">
       <a class="btn" href="https://wa.me/5517991648013?text=Ol%C3%A1%20Adailson%2C%20gostaria%20de%20um%20or%C3%A7amento%20de%20projeto." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+      <a class="btn alt" href="#obras">Ver obras</a>
       <a class="btn alt" href="#portfolio">Ver projetos</a>
     </div>
     <div class="facts">
@@ -104,46 +105,91 @@ header .btn{min-height:40px;padding:8px 16px;font-size:15px}
 </div></section>
 
 <style>
-#portfolio{background:var(--soft)}
-#portfolio h2{margin-bottom:12px}
-#portfolio .sub{color:var(--mut);margin:0 0 36px}
-.port{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
-.port figure{margin:0;background:var(--bg);border-radius:8px;overflow:hidden;grid-column:span 4;display:flex;flex-direction:column}
-.port figure.w{grid-column:span 8}
-.port img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#ddd}
-.port .duo{display:grid;grid-template-columns:1fr 1fr;gap:2px}.port .duo img{aspect-ratio:4/3}.port figure>img,.port figure>.duo,.port figure>.pv{flex:1 1 auto}.port figure>img{height:100%}.port .duo img,.pv img,.pv video{height:100%}.pv{display:flex}
-.port figcaption{padding:14px 16px 16px}
-.port figcaption b{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:22px;line-height:1.15}
-.port figcaption span{color:var(--mut);font-size:14.5px}
-@media(max-width:860px){.port figure,.port figure.w{grid-column:span 6}}
-@media(max-width:560px){.port figure,.port figure.w{grid-column:span 12}}
-.feat{display:grid;grid-template-columns:1fr;background:var(--dark);color:#fff;border-radius:10px;overflow:hidden;margin-bottom:16px}
-.feat>img,.feat>video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1b2535}.vlink{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:var(--red);font-weight:700;text-decoration:none}.vlink:hover{text-decoration:underline}.port video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1b2535}.port figcaption .vlink{display:flex;margin-top:8px;font-size:14.5px}
-.feat .fx{padding:26px 28px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:32px;align-items:start}.feat .fx>small{justify-self:start}.feat .fx>*{grid-column:1}.feat .fx>.th{grid-column:2;grid-row:1/6;align-self:center;grid-template-columns:1fr 1fr}
-.feat small{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--red);color:#111;font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase}
+#obras{background:var(--soft)}
+.sub{color:var(--mut);margin:12px 0 32px}
+.ob{background:var(--bg);border-radius:10px;overflow:hidden}
+.ob+.ob{margin-top:28px}
+.ob .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.ob .main{padding:0;border:0;background:none;cursor:pointer;display:block}
+.ob .main img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover}
+.ob .tx{padding:28px;align-self:center}
+.ob h3{font-size:clamp(26px,3vw,34px);margin:0 0 6px}.ob .loc{color:var(--mut);font-weight:600;margin:0 0 12px}
+.ob p{color:var(--mut);margin:0 0 20px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+button.btn{border:0;font:inherit;font-weight:700;cursor:pointer}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:16px}
+.parts button{padding:0;border:0;background:none;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.parts img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.parts b{display:block;margin-top:8px;line-height:1.25}.parts span{font-size:14px;color:var(--mut)}
+@media(max-width:860px){.ob .top{grid-template-columns:1fr}.ob .tx{padding:22px 18px 8px}}
+@media(max-width:560px){.parts{grid-template-columns:1fr 1fr}}
+</style>
+<section id="obras"><div class="wrap">
+  <h2>Obras executadas</h2>
+  <p class="sub">Fotos reais de estruturas que projetei, já montadas. Cada obra com a montagem e o projeto dela.</p>
+  <div id="obl"></div>
+</div></section>
+
+<style>
+#portfolio .sub{margin-bottom:28px}
+.feat{display:grid;grid-template-columns:1fr;background:var(--dark);color:#fff;border-radius:10px;overflow:hidden;margin-bottom:36px}
+.feat>video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#1b2535}
+.feat .fx{padding:26px 28px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:32px;align-items:start}.feat .fx>small{justify-self:start}.feat .fx>*{grid-column:1}.feat .fx>.th{grid-column:2;grid-row:1/6;align-self:center}
+.feat small{display:inline-block;padding:4px 10px;border-radius:99px;background:var(--red);color:#111;font-weight:700;font-size:13px}
 .feat h3{font-size:clamp(26px,3vw,34px);margin:12px 0 8px}
 .feat p{color:#d6d6d6;margin:0 0 14px;font-size:15.5px}
 .feat ul{list-style:none;margin:0 0 14px;padding:0;font-size:14.5px}
 .feat li{display:grid;grid-template-columns:7em 1fr;gap:8px;padding:6px 0;border-top:1px solid #ffffff1f}
 .feat li b{color:var(--red)}.feat li span{color:#e6e6e6}
 .feat .th{display:grid;grid-template-columns:1fr 1fr;gap:8px}.feat .th img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
-@media(max-width:860px){.feat .fx{grid-template-columns:1fr}.feat .fx>.th{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr;margin-top:20px}}
-.cover{position:relative;display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;cursor:pointer;background:#000;text-align:left;color:#fff;font:inherit}
-.cover img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .5s}
-.cover:hover img{transform:scale(1.03)}
-.cover .ov{position:absolute;inset:auto 0 0 0;padding:28px 24px 22px;background:linear-gradient(transparent,#000c);display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px}
-.cover .ov b{font-family:"Sofia Sans Condensed",sans-serif;font-size:clamp(24px,3.5vw,36px);line-height:1.05}
-.cover .ov span{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:6px;background:var(--red);color:#111;font-weight:700}
-.cover:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.port[hidden]{display:none}
-.port{margin-top:16px}
+.vbtns{margin-top:16px}.vplay{background:var(--red);color:#111;border:0;border-radius:6px;min-height:46px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer}.vplay:hover{filter:brightness(1.08)}
+@media(max-width:860px){.feat .fx{grid-template-columns:1fr}.feat .fx>.th{grid-column:1;grid-row:auto;margin-top:20px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.chips button{min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.chips button:hover{border-color:var(--red)}@media(max-width:560px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px}.chips button{flex:none}}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.port{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer}
+.card:hover{border-color:var(--red)}
+.card .im{position:relative;display:block}
+.card img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#ddd}
+.card .tag{position:absolute;left:10px;top:10px;padding:3px 10px;border-radius:4px;background:#111d;color:#fff;font-size:13px;font-weight:600}
+.card .pl{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;background:var(--red);color:#111;display:grid;place-items:center;padding-left:3px}
+.card .tx{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card b{font-family:"Sofia Sans Condensed",sans-serif;font-size:23px;line-height:1.15}
+.card .d{color:var(--mut);font-size:14.5px;margin:4px 0 12px}
+.card .n{margin-top:auto;font-size:14px;font-weight:600}
+.more{display:flex;justify-content:center;margin-top:28px}.more[hidden]{display:none}
 .insta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:36px;padding:24px;border-radius:8px;background:var(--dark);color:#fff}
 .insta p{margin:0;font-size:17px}
 .insta .btn{background:#fff;color:#111}
+button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.gal{width:min(1180px,100%);max-width:100%;height:100dvh;max-height:100dvh;margin:auto;padding:0;border:0;background:#111;color:#fff}
+.gal::backdrop{background:#000d}
+.gal[open]{display:flex;flex-direction:column}
+.gal .hd{display:flex;align-items:start;justify-content:space-between;gap:16px;padding:14px 18px 10px}
+.gal h3{font-size:clamp(22px,3vw,30px)}
+.gal .hd p{margin:4px 0 0;color:#bdbdbd;font-size:14.5px;line-height:1.4}
+.gal .x{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#111;font-size:24px;line-height:1;cursor:pointer}
+.gal .tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 18px 10px;flex:none}.gal .tabs:empty{display:none}
+.gal .tabs button{flex:none;min-height:40px;padding:6px 14px;border:1px solid #ffffff40;border-radius:6px;background:none;color:#fff;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.gal .tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#111}
+.gal .st{position:relative;flex:1 1 0;min-height:0;background:#000}
+.gal .st img,.gal .st video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.gal [hidden]{display:none!important}
+.gal .ar{position:absolute;top:50%;z-index:1;width:46px;height:46px;margin-top:-23px;border:0;border-radius:50%;background:#fffd;color:#111;font-size:24px;line-height:1;cursor:pointer}
+.gal .pv{left:10px}.gal .nx{right:10px}
+.gal .cp{display:flex;justify-content:space-between;gap:16px;padding:10px 18px 0;font-size:15px;min-height:34px}.gal .cp span:last-child{flex:none;color:#bdbdbd;font-variant-numeric:tabular-nums}
+.gal .ths{display:flex;gap:8px;overflow-x:auto;padding:10px 18px;flex:none}
+.gal .ths button{position:relative;flex:none;width:84px;height:60px;padding:0;border:2px solid transparent;border-radius:5px;overflow:hidden;background:#222;cursor:pointer;opacity:.65}
+.gal .ths button[aria-current=true]{border-color:var(--red);opacity:1}
+.gal .ths img{width:100%;height:100%;object-fit:cover}.gal .ths i{position:absolute;inset:0;display:grid;place-items:center;color:#fff;background:#0006;font-style:normal}
+.gal .ft{display:flex;flex-wrap:wrap;gap:10px;padding:4px 18px 16px;flex:none}
+.gal .ft .btn{min-height:44px;padding:9px 18px}
 </style>
 <section id="portfolio"><div class="wrap">
   <h2>Projetos elaborados</h2>
-  <p class="sub">Do modelo calculado à estrutura montada.</p>
+  <p class="sub">Modelos 3D dos projetos. Toque em um para ver as imagens e o vídeo dele.</p>
   <article class="feat">
     <video src="img/pergolado-l-loop.mp4" poster="img/pergolado-l.webp" autoplay muted loop playsinline preload="metadata" aria-label="Pergolado metálico em L: montagem peça por peça no modelo 3D"></video>
     <div class="fx">
@@ -160,51 +206,22 @@ header .btn{min-height:40px;padding:8px 16px;font-size:15px}
       <div class="th"><img src="img/pergolado-l-frente.webp" alt="Pergolado visto de frente, de dia" loading="lazy"><img src="img/pergolado-l-noite.webp" alt="Pergolado à noite, com forro amadeirado iluminado" loading="lazy"></div>
     </div>
   </article>
-  <button class="cover" id="cover" aria-expanded="false" aria-controls="port">
-    <img src="img/capa-obra.jpg" alt="Estrutura metálica treliçada montada em obra">
-    <div class="ov"><b>Do projeto à obra montada</b><span id="coverTxt">Ver todos os projetos (23)</span></div>
-  </button>
-  <div class="port" id="port" hidden></div>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar projetos por tipo"></div>
+  <div class="port" id="port"></div>
+  <div class="more" id="more"><button type="button" class="btn" id="moreb"></button></div>
   <div class="insta">
     <p>Acompanhe os projetos novos no Instagram <b>@eng.adailsonbaesso</b></p>
     <a class="btn" href="https://www.instagram.com/eng.adailsonbaesso/" target="_blank" rel="noopener">Ver no Instagram</a>
   </div>
-  <!-- Para mostrar o feed automático do Instagram aqui, cole abaixo o código do widget (Behold ou LightWidget) depois de publicar o site. -->
 </div></section>
-
-<style>
-#obras .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
-#obras .head p{color:var(--mut);margin:0}
-.ob{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center;margin-bottom:24px}
-.ob img{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}
-.ob h3{font-size:30px;margin:0 0 6px}.ob .loc{color:var(--red);font-weight:700;margin:0 0 12px}
-.ob p{color:var(--mut);margin:0 0 20px}
-.og{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
-.og button{padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:inherit;color:inherit}
-.og img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}
-.og span{display:block;font-size:14px;color:var(--mut);margin-top:6px}
-.vbtns{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:16px}.vbtns .vlink{margin-top:0}.vplay{background:var(--red);color:#111;border:0;border-radius:6px;min-height:46px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer}.vplay:hover{filter:brightness(1.08)}.vm video{display:block;border-radius:8px;background:#000;width:min(1100px,100%);aspect-ratio:16/9;max-height:85vh}.vm video.vert{width:auto;height:85vh;aspect-ratio:9/16;max-width:100%}.pv{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:pointer}.pv img{display:block;width:100%}.pvb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#f8931fe6;color:#111;font-size:26px;display:flex;align-items:center;justify-content:center;padding-left:5px;box-shadow:0 4px 18px #0006;transition:transform .15s}.pv:hover .pvb{transform:translate(-50%,-50%) scale(1.1)}
-.lb{position:fixed;inset:0;z-index:50;background:#000e;display:none;align-items:center;justify-content:center;padding:20px}
-.lb.on{display:flex}.lb img{max-width:100%;max-height:85vh;border-radius:8px}
-.lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;margin:0}
-.lb button{position:absolute;top:14px;right:18px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;font-size:22px;cursor:pointer}
-@media(max-width:860px){.ob{grid-template-columns:1fr}}
-</style>
-<section id="obras"><div class="wrap">
-  <div class="head"><h2>Obras executadas</h2><p>Estruturas que projetei, já montadas e em uso.</p></div>
-  <div class="ob">
-    <img src="img/obra-portal-frente.webp" alt="Vista frontal do portal de acesso" loading="lazy">
-    <div>
-      <h3>Portal de acesso · Loteamento Villaggio Veneto</h3>
-      <p class="loc">Pindorama-SP</p>
-      <p>Treliças metálicas sobre os portões e guaritas, pergolado em perfis curvados e acabamento em pintura grafite.</p>
-      <a class="btn" href="https://wa.me/5517991648013?text=Ol%C3%A1%20Adailson%2C%20vi%20o%20portal%20no%20seu%20site%20e%20quero%20um%20projeto%20assim." target="_blank" rel="noopener">Quero um projeto assim</a>
-    </div>
-  </div>
-  <div class="og" id="og"></div>
-</div></section>
-<div class="lb vm" id="vm" role="dialog" aria-modal="true" aria-label="Vídeo do projeto"><button type="button" id="vmx" aria-label="Fechar">×</button><video id="vmv" controls playsinline preload="none"></video></div>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" id="lbx" aria-label="Fechar">×</button><img id="lbi" alt=""><p id="lbp"></p></div>
+<dialog class="gal" id="gal" aria-labelledby="gt">
+  <div class="hd"><div><h3 id="gt"></h3><p id="gd"></p></div><button type="button" class="x" id="gx" aria-label="Fechar">×</button></div>
+  <div class="tabs" id="gtabs"></div>
+  <div class="st" id="gst"><img id="gi" alt=""><video id="gv" controls playsinline preload="none" hidden></video><button type="button" class="ar pv" id="gp" aria-label="Anterior">‹</button><button type="button" class="ar nx" id="gn" aria-label="Próxima">›</button></div>
+  <div class="cp"><span id="gc"></span><span id="gk"></span></div>
+  <div class="ths" id="gth"></div>
+  <div class="ft"><a class="btn" id="gw" target="_blank" rel="noopener">Quero um projeto assim</a><a class="btn alt" id="gig" target="_blank" rel="noopener">Ver no Instagram</a></div>
+</dialog>
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:24px;margin-top:40px;counter-reset:s}
@@ -299,46 +316,120 @@ const svcs=[
 ];
 document.getElementById('svcs').innerHTML=svcs.map(([i,t,d])=>`<div class="svc"><svg viewBox="0 0 24 24">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const port=[
- ['estadio.webp','Cobertura metálica para estádio','Estudo conceitual autoral: arcos treliçados e cobertura em treliça espacial','w','https://www.instagram.com/p/DhGeW1EBuHe/','estadio-video.mp4'],
- ['estadio-estrutura.webp|estadio-trelica.webp','Estádio: estrutura e treliça','Modelo 3D da estrutura sem o fechamento',''],
- ['portal-noite.webp','Portal de Acesso Futurista','Arco de 30 m em treliça espacial e cobertura de 16 × 24 m','w','https://www.instagram.com/p/Dg8fn-KB720/','portal-video.mp4'],
- ['portal-dia.webp|portal-forro.webp','Portal Futurista: dia e forro','Cobertura com claraboia e forro de madeira',''],
- ['obra-9.jpg','Estrutura montada','Pórticos treliçados em obra',''],
- ['obra-13.jpg','Montagem em andamento','Pilares e vigas treliçadas',''],
- ['obra-17.jpg','Cobertura em execução','Terças e treliças da cobertura',''],
- ['galpao45.webp','Galpão 2 águas com escritório','Fechamento metálico e escritório em dois pisos','w'],
- ['mezanino.webp','Mezanino com escada normativa','Guarda-corpo, patamares e vigas treliçadas','','https://www.instagram.com/p/DhDKe3lhL4z/','mezanino-reel.mp4'],
- ['galpao-ponte.webp','Galpão industrial com ponte rolante 50 t','Pilares treliçados, vigas de rolamento e cobertura 2 águas','w'],
- ['galpao-arco.webp','Galpão com cobertura em arco','Treliças em arco, terças e contraventamentos',''],
- ['galpao-27.webp','Galpão 2 águas 27 × 27 m','Tesouras treliçadas, terças e fechamento lateral',''],
- ['cobertura-17.webp','Cobertura 2 águas 17,5 × 17 m','Treliças, pilares e chumbadores','','https://www.instagram.com/p/DdWLLSxm_dF/'],
- ['portico.webp','Estrutura aporticada','Pilares, vigas treliçadas e chumbadores',''],
- ['torres.webp','Duas torres: escada e estaiada 60 m','Torre de escada com estrutura do elevador e torre estaiada treliçada de 60 m','w','https://www.instagram.com/p/DhOKoBShw3A/','torres-video-v2.mp4'],
- ['torre.webp','Torre Escada e Plataforma Elevador Metálica','Escada com patamares e plataforma em estrutura treliçada',''],
- ['torre-estaiada.webp','Torre estaiada 60 m','Mastro treliçado com estais em três direções e fundação em bloco sobre estacas',''],
- ['orbital-noite.webp','Projeto Orbital 360°','Edifício circular de 60 m de diâmetro e 18 m de altura, em estrutura metálica','w','','orbital-reel.mp4'],
- ['alambrado.webp','Alambrado para campo e quadras','Estrutura tubular para futebol e beach tennis','w'],
- ['lvvertical.webp','Linha de vida vertical','Escada marinheiro com trava-quedas',''],
- ['rancho.webp','Cobertura com treliças','Estrutura metálica para área de lazer',''],
- ['balanco.webp|galpao.webp','Portal Condomínio e portão','Cobertura treliçada do portal e portão de acesso','w'],
- ['plataforma.webp','Plataforma elevada','Plataforma com guarda-corpo em estrutura treliçada',''],
- ['pilares.webp','Pilares Industriais para Esteira de Correia','Pilares em estrutura metálica para transportador',''],
- ['ancoragem.webp','Ponto de ancoragem com olhal','Peça para içamento e linha de vida',''],
- ['posto.webp','Cobertura de posto de combustível','Estudo de cobertura metálica em 3D','w'],
- ['rafinha.webp','Cobertura residencial','Cobertura metálica sobre área externa',''],
- ['obra-2.webp','Obra em andamento','Estrutura ganhando forma no canteiro',''],
- ['shed.webp','Galpão modelo shed','Cobertura em dente de serra com treliças de aço','w'],
- ['galpao-mezanino.webp','Galpão com mezanino','Pórticos treliçados, mezanino e escada',''],
- ['lsf.webp','Casa em Light Steel Frame','Projeto residencial em perfis de aço galvanizado',''],
- ['hvac.webp','Climatização dutada','Cozinha gourmet com dutos embutidos no forro',''],
+// PROJETOS: um item por projeto. cat = filtros; m = imagens [arquivo, legenda]; v = [vídeo, capa]; ig = link do post
+const cats=[['todos','Todos'],['galpao','Galpões'],['cob','Coberturas e pergolados'],['torre','Mezaninos, escadas e torres'],['ind','Industrial e içamento'],['res','Residencial'],['conc','Conceituais']];
+const proj=[
+ {id:'portal-condominio',t:'Portal de acesso de condomínio',d:'Cobertura treliçada sobre as pistas. Projeto que virou obra.',cat:'cob',tag:'Obra executada',m:[['balanco.webp','Modelo 3D do portal com as pistas'],['galpao.webp','Estrutura: treliças e pilares']]},
+ {id:'mezanino',t:'Mezanino com escada normativa',d:'Guarda-corpo, patamares e vigas treliçadas',cat:'torre',m:[['mezanino.webp','Mezanino, escada e guarda-corpo']],v:['mezanino-reel.mp4','mezanino.webp'],ig:'https://www.instagram.com/p/DhDKe3lhL4z/'},
+ {id:'torres',t:'Duas torres: escada e estaiada 60 m',d:'Torre de escada com estrutura do elevador e torre estaiada treliçada',cat:'torre',m:[['torre.webp','Torre de escada com patamares e estrutura do elevador'],['torre-estaiada.webp','Torre estaiada de 60 m, com estais em três direções'],['torres.webp','As duas torres']],v:['torres-video-v2.mp4','torres.webp'],ig:'https://www.instagram.com/p/DhOKoBShw3A/'},
+ {id:'galpao-escritorio',t:'Galpão 2 águas com escritório',d:'Fechamento metálico e escritório em dois pisos',cat:'galpao',m:[['galpao45.webp','Galpão com escritório na frente']]},
+ {id:'galpao-ponte',t:'Galpão industrial com ponte rolante 50 t',d:'Pilares treliçados, vigas de rolamento e cobertura 2 águas',cat:'galpao ind',m:[['galpao-ponte.webp','Estrutura com a ponte rolante']]},
+ {id:'estadio',t:'Cobertura metálica para estádio',d:'Estudo autoral: arcos treliçados e cobertura em treliça espacial',cat:'conc cob',tag:'Conceitual',m:[['estadio.webp','Cobertura completa'],['estadio-estrutura.webp','Estrutura sem o fechamento'],['estadio-trelica.webp','Arcos em treliça espacial']],v:['estadio-video.mp4','estadio.webp'],ig:'https://www.instagram.com/p/DhGeW1EBuHe/'},
+ {id:'portal-futurista',t:'Portal de Acesso Futurista',d:'Arco de 30 m em treliça espacial e cobertura de 16 × 24 m',cat:'conc cob',tag:'Conceitual',m:[['portal-noite.webp','Portal à noite'],['portal-dia.webp','Portal de dia, com claraboia'],['portal-forro.webp','Forro de madeira sob a treliça']],v:['portal-video.mp4','portal-noite.webp'],ig:'https://www.instagram.com/p/Dg8fn-KB720/'},
+ {id:'orbital',t:'Projeto Orbital 360°',d:'Edifício circular de 60 m de diâmetro e 18 m de altura, em estrutura metálica',cat:'conc',tag:'Conceitual',m:[['orbital-noite.webp','Vista à noite'],['orbital.webp','Vista externa de dia'],['orbital-anel.webp','Anel central da cobertura'],['orbital-rampa.webp','Rampas internas']],v:['orbital-reel.mp4','orbital-reel-poster.jpg']},
+ {id:'galpao-arco',t:'Galpão com cobertura em arco',d:'Treliças em arco, terças e contraventamentos',cat:'galpao',m:[['galpao-arco.webp','Estrutura vista de frente']]},
+ {id:'pergolado-l',t:'Pergolado metálico em L',d:'Do projeto 3D à montagem, peça por peça, com forro amadeirado e calha embutida',cat:'cob res',dest:1,m:[['pergolado-l.webp','Vista de cima'],['pergolado-l-frente.webp','Vista de frente, de dia'],['pergolado-l-noite.webp','À noite, com iluminação embutida no forro']],v:['pergolado-l-video.mp4','pergolado-l.webp']},
+ {id:'galpao-27',t:'Galpão 2 águas 27 × 27 m',d:'Tesouras treliçadas, terças e fechamento lateral',cat:'galpao',m:[['galpao-27.webp','Estrutura completa']]},
+ {id:'shed',t:'Galpão modelo shed',d:'Cobertura em dente de serra com treliças de aço',cat:'galpao',m:[['shed.webp','Estrutura do shed']]},
+ {id:'galpao-mezanino',t:'Galpão com mezanino',d:'Pórticos treliçados, mezanino e escada',cat:'galpao torre',m:[['galpao-mezanino.webp','Galpão com mezanino e escada']]},
+ {id:'cobertura-17',t:'Cobertura 2 águas 17,5 × 17 m',d:'Treliças, pilares e chumbadores',cat:'cob',m:[['cobertura-17.webp','Estrutura da cobertura']],ig:'https://www.instagram.com/p/DdWLLSxm_dF/'},
+ {id:'alambrado',t:'Alambrado para campo e quadras',d:'Estrutura tubular para futebol e beach tennis',cat:'cob',m:[['alambrado.webp','Campo e quadras com o alambrado']]},
+ {id:'lsf',t:'Casa em Light Steel Frame',d:'Projeto residencial em perfis de aço galvanizado',cat:'res',m:[['lsf.webp','Estrutura completa em LSF']]},
+ {id:'posto',t:'Cobertura de posto de combustível',d:'Estudo de cobertura metálica em 3D',cat:'cob',m:[['posto.webp','Cobertura sobre as bombas']]},
+ {id:'rancho',t:'Cobertura com treliças',d:'Estrutura metálica para área de lazer',cat:'cob res',m:[['rancho.webp','Treliças da cobertura']]},
+ {id:'residencial',t:'Cobertura residencial',d:'Cobertura metálica sobre área externa',cat:'cob res',m:[['rafinha.webp','Cobertura sobre a área externa']]},
+ {id:'hvac',t:'Climatização dutada',d:'Cozinha gourmet com dutos embutidos no forro',cat:'res',m:[['hvac.webp','Rede de dutos no ambiente']]},
+ {id:'portico',t:'Estrutura aporticada',d:'Pilares, vigas treliçadas e chumbadores',cat:'galpao',m:[['portico.webp','Pórticos e ligações']]},
+ {id:'plataforma',t:'Plataforma elevada',d:'Plataforma com guarda-corpo em estrutura treliçada',cat:'ind torre',m:[['plataforma.webp','Plataforma e pilar treliçado']]},
+ {id:'pilares',t:'Pilares para esteira de correia',d:'Pilares metálicos para transportador industrial',cat:'ind',m:[['pilares.webp','Pilares do transportador']]},
+ {id:'linha-vida',t:'Linha de vida vertical',d:'Escada marinheiro com trava-quedas',cat:'ind',m:[['lvvertical.webp','Escada marinheiro com linha de vida']]},
+ {id:'ancoragem',t:'Ponto de ancoragem com olhal',d:'Peça para içamento e linha de vida',cat:'ind',m:[['ancoragem.webp','Peça de ancoragem']]},
 ];
-const pg=document.getElementById('port');
-const med=(f,t)=>f.endsWith('.mp4')?`<video src="img/${f}" poster="img/${f.replace('-loop.mp4','-noite.webp')}" autoplay muted loop playsinline preload="none" aria-label="${t}"></video>`:`<img src="img/${f}" alt="${t}" loading="lazy">`;
-pg.innerHTML=port.map(([f,t,d,c,v,mv])=>`<figure class="${c}">${mv?`<button type="button" class="pv" data-v="${mv}" data-p="${f}" aria-label="Assistir vídeo: ${t}">${med(f,t)}<span class="pvb" aria-hidden="true">▶</span></button>`:f.includes('|')?'<div class="duo">'+f.split('|').map(x=>`<img src="img/${x}" alt="${t}" loading="lazy">`).join('')+'</div>':med(f,t)}<figcaption><b>${t}</b><span>${d}</span>${v?`<a class="vlink" href="${v}" target="_blank" rel="noopener">Ver no Instagram</a>`:''}</figcaption></figure>`).join('');
-const cvBtn=document.getElementById('cover'),ct=document.getElementById('coverTxt');
-ct.textContent='Ver todos os projetos ('+port.length+')';
-cvBtn.addEventListener('click',()=>{const open=pg.hidden;pg.hidden=!open;cvBtn.setAttribute('aria-expanded',open);ct.textContent=open?'Ocultar projetos':'Ver todos os projetos ('+port.length+')';if(open)pg.scrollIntoView({behavior:'smooth',block:'start'});});
+// OBRAS: um item por obra. Para obra nova, copie o bloco e troque os textos e as fotos.
+const obras=[
+ {id:'villaggio-veneto',t:'Portal de acesso do Loteamento Villaggio Veneto',loc:'Pindorama-SP',d:'Treliças metálicas sobre os portões e guaritas, pergolado em perfis curvados e acabamento em pintura grafite.',capa:'obra-portal-frente.webp',g:[
+  ['Obra pronta',[
+   ['obra-portal-frente.webp','Vista frontal do portal'],
+   ['obra-portal-angulo.webp','Treliças em balanço sobre os portões'],
+   ['obra-portal-entrada.webp','Entrada com guaritas e portões'],
+   ['obra-portal-lateral.webp','Vão livre sobre as pistas'],
+   ['obra-vv-entrada-sob.webp','Entrada sob a cobertura: treliças e telhas'],
+   ['obra-portal-cobertura.webp','Cobertura vista de baixo: treliças e terças'],
+   ['obra-portal-pergolado.webp','Pergolado em perfis curvados'],
+   ['obra-portal-guarita.webp','Guarita sob a cobertura'],
+   ['obra-portal-detalhe.webp','Detalhe das treliças e do fechamento lateral']]],
+  ['Montagem',[
+   ['obra-vv-m3.webp','Pórticos e treliças em balanço'],
+   ['obra-vv-m1.webp','Treliças no chão antes do içamento'],
+   ['obra-2.webp','Primeiro pilar treliçado no lugar'],
+   ['obra-vv-m2.webp','Pilares treliçados e vigas curvas'],
+   ['obra-vv-m6.webp','Içamento com caminhão munck'],
+   ['obra-vv-m4.webp','Içamento da treliça de topo'],
+   ['obra-vv-m5.webp','Vigas principais posicionadas'],
+   ['obra-vv-m7.webp','Vigas curvas vistas de baixo'],
+   ['obra-vv-m8.webp','Treliças principais sobre os pilares'],
+   ['obra-vv-m9.webp','Terças sobre as treliças'],
+   ['obra-13.jpg','Pilares e vigas treliçadas'],
+   ['obra-17.jpg','Terças e treliças da cobertura'],
+   ['obra-vv-m10.webp','Pórtico do pergolado'],
+   ['obra-vv-m11.webp','Pergolado em perfis curvados'],
+   ['capa-obra.jpg','Estrutura montada sobre as pistas'],
+   ['obra-vv-m13.webp','Estrutura completa antes do acabamento']]],
+  ['Telhado',[
+   ['obra-vv-t1.webp','Telhas trapezoidais sobre as terças'],
+   ['obra-vv-t2.webp','Telhas e rufo lateral'],
+   ['obra-vv-t3.webp','Cobertura concluída sobre a estrutura'],
+   ['obra-vv-m12.webp','Telhado visto de baixo durante a montagem']]],
+  ['Projeto 3D',[
+   ['balanco.webp','Modelo 3D do portal com as pistas'],
+   ['galpao.webp','Estrutura: treliças e pilares']]],
+  ['Placa da obra',[
+   ['obra-vv-placa.webp','Placa da obra com a responsabilidade técnica']]]
+ ]}
+];
+const $=id=>document.getElementById(id),qtd=(n,a,b)=>n+' '+(n===1?a:b);
+const nf=o=>o.g.reduce((n,[k,m])=>n+(k==='Projeto 3D'?0:m.length),0);
+$('obl').innerHTML=obras.map((o,i)=>`<article class="ob"><div class="top"><button type="button" class="main" data-o="${i}" data-g="0" aria-label="Ver fotos: ${o.t}"><img src="img/${o.capa}" alt="${o.t}" loading="lazy"></button><div class="tx"><h3>${o.t}</h3><p class="loc">${o.loc}</p><p>${o.d}</p><div class="acts"><button type="button" class="btn" data-o="${i}" data-g="0">Ver fotos da obra (${nf(o)})</button></div></div></div><div class="parts">${o.g.map(([k,m],g)=>`<button type="button" data-o="${i}" data-g="${g}"><img src="img/${(k==='Obra pronta'&&m[1]||m[0])[0]}" alt="" loading="lazy"><b>${k}</b><span>${k==='Projeto 3D'?qtd(m.length,'imagem','imagens'):qtd(m.length,'foto','fotos')}</span></button>`).join('')}</div></article>`).join('');
+let cat='todos',all=false;const LIM=9;
+const has=(p,c)=>c==='todos'?!p.dest:p.cat.split(' ').includes(c);
+$('chips').innerHTML=cats.map(([c,t])=>`<button type="button" data-c="${c}" aria-pressed="${c===cat}">${t} (${c==='todos'?proj.length:proj.filter(p=>has(p,c)).length})</button>`).join('');
+const draw=()=>{const l=proj.filter(p=>has(p,cat)),v=all||cat!=='todos'?l:l.slice(0,LIM);
+ $('port').innerHTML=v.map(p=>`<button type="button" class="card" data-p="${p.id}"><span class="im"><img src="img/${p.m[0][0]}" alt="" loading="lazy">${p.tag?`<span class="tag">${p.tag}</span>`:''}${p.v?'<span class="pl" aria-hidden="true">▶</span>':''}</span><span class="tx"><b>${p.t}</b><span class="d">${p.d}</span><span class="n">${p.v?'Vídeo e ':''}${qtd(p.m.length,'imagem','imagens')}</span></span></button>`).join('');
+ $('more').hidden=cat!=='todos'||l.length<=LIM;$('moreb').textContent=all?'Mostrar menos':'Ver mais '+(l.length-LIM)+' projetos';};
+draw();
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;all=false;for(const x of $('chips').children)x.setAttribute('aria-pressed',x===b);draw();});
+$('moreb').addEventListener('click',()=>{all=!all;draw();if(!all)$('chips').scrollIntoView({block:'center'});});
+
+// Janela com as fotos, imagens e vídeo de uma obra ou projeto
+const gal=$('gal'),gi=$('gi'),gv=$('gv');let cur=null,tab=0,ix=0;
+const show=n=>{const l=cur.g[tab][1];ix=(n+l.length)%l.length;const [f,c,po]=l[ix],vid=f.endsWith('.mp4');
+ gv.pause();gi.hidden=vid;gv.hidden=!vid;
+ if(vid){if(gv.getAttribute('src')!=='img/'+f){gv.poster='img/'+po;gv.src='img/'+f;}const p=gv.play();if(p)p.catch(()=>{});}else{gi.src='img/'+f;gi.alt=c;}
+ $('gc').textContent=c;$('gk').textContent=(ix+1)+' de '+l.length;$('gp').hidden=$('gn').hidden=l.length<2;
+ [...$('gth').children].forEach((b,i)=>{b.setAttribute('aria-current',i===ix);if(i===ix){const t=$('gth');t.scrollLeft=b.offsetLeft-t.offsetLeft-(t.clientWidth-b.offsetWidth)/2;}});};
+const setTab=n=>{tab=n;[...$('gtabs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));const l=cur.g[n][1];
+ $('gth').hidden=l.length<2;$('gth').innerHTML=l.map(([f,c,po],i)=>`<button type="button" data-i="${i}" aria-label="${c}"><img src="img/${po||f}" alt="" loading="lazy">${po?'<i>▶</i>':''}</button>`).join('');show(0);};
+const abrir=(o,n)=>{cur=o;$('gt').textContent=o.t;$('gd').textContent=o.d;
+ $('gtabs').innerHTML=o.g.length>1?o.g.map(([k,m],i)=>`<button type="button" data-i="${i}">${k} (${m.length})</button>`).join(''):'';
+ $('gw').href='https://wa.me/5517991648013?text='+encodeURIComponent('Olá Adailson, vi no seu site "'+o.t+'" e quero um projeto assim.');
+ $('gig').hidden=!o.ig;if(o.ig)$('gig').href=o.ig;
+ if(!gal.open){gal.showModal();document.documentElement.style.overflow='hidden';history.pushState({gal:1},'');}
+ setTab(n||0);};
+const abrirProj=id=>{const p=proj.find(x=>x.id===id);abrir({...p,g:[['',[...(p.v?[[p.v[0],'Vídeo do projeto',p.v[1]]]:[]),...p.m]]]});};
+const fechar=()=>{if(gal.open)gal.close();};
+gal.addEventListener('close',()=>{gv.pause();gv.removeAttribute('src');gv.load();document.documentElement.style.overflow='';if(history.state&&history.state.gal)history.back();});
+addEventListener('popstate',fechar); // botão voltar do celular fecha a janela
+$('gx').addEventListener('click',fechar);
+gal.addEventListener('click',e=>{if(e.target===gal)fechar();});
+$('gp').addEventListener('click',()=>show(ix-1));$('gn').addEventListener('click',()=>show(ix+1));
+$('gtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTab(+b.dataset.i);});
+$('gth').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i);});
+gal.addEventListener('keydown',e=>{if(e.target===gv)return;if(e.key==='ArrowLeft')show(ix-1);if(e.key==='ArrowRight')show(ix+1);});
+let tx=null;$('gst').addEventListener('touchstart',e=>{tx=e.target===gv||e.touches.length>1?null:e.touches[0].clientX;},{passive:true});
+$('gst').addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>45&&cur.g[tab][1].length>1)show(ix+(d<0?1:-1));},{passive:true});
+$('obl').addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(b)abrir(obras[+b.dataset.o],+b.dataset.g);});
+$('port').addEventListener('click',e=>{const b=e.target.closest('.card');if(b)abrirProj(b.dataset.p);});
+$('vplay').addEventListener('click',()=>abrirProj('pergolado-l'));
 
 const steps=[
  ['Orçamento','Você manda planta, croqui ou medidas. Eu devolvo o escopo e o valor do projeto.'],
@@ -359,51 +450,7 @@ const cv=[
 ];
 document.getElementById('cv').innerHTML=cv.map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join('');
 
-const ob=[
- ['obra-portal-angulo.webp','Treliças em balanço sobre os portões'],
- ['obra-portal-entrada.webp','Entrada com guaritas e portões'],
- ['obra-portal-lateral.webp','Vão livre sobre as pistas'],
- ['obra-portal-cobertura.webp','Cobertura vista de baixo: treliças e terças'],
- ['obra-portal-pergolado.webp','Pergolado em perfis curvados'],
- ['obra-portal-guarita.webp','Guarita sob a cobertura'],
- ['obra-portal-detalhe.webp','Detalhe das treliças e do fechamento lateral'],
- ['obra-vv-entrada-sob.webp','Entrada sob a cobertura: treliças e telhas'],
- ['obra-vv-m1.webp','Montagem: treliças no chão antes do içamento'],
- ['obra-vv-m2.webp','Montagem: pilares treliçados e vigas curvas'],
- ['obra-vv-m3.webp','Montagem: pórticos e treliças em balanço'],
- ['obra-vv-m4.webp','Montagem: içamento da treliça de topo'],
- ['obra-vv-m5.webp','Montagem: vigas principais posicionadas'],
- ['obra-vv-m6.webp','Montagem: içamento com caminhão munck'],
- ['obra-vv-m7.webp','Montagem: vigas curvas vistas de baixo'],
- ['obra-vv-m8.webp','Montagem: treliças principais sobre os pilares'],
- ['obra-vv-m9.webp','Montagem: terças sobre as treliças'],
- ['obra-vv-m10.webp','Montagem: pórtico do pergolado'],
- ['obra-vv-m11.webp','Montagem: pergolado em perfis curvados'],
- ['obra-vv-m12.webp','Cobertura vista de baixo durante a montagem'],
- ['obra-vv-m13.webp','Estrutura completa antes do acabamento'],
- ['obra-vv-t1.webp','Telhas trapezoidais sobre as terças'],
- ['obra-vv-t2.webp','Cobertura: telhas e rufo lateral'],
- ['obra-vv-t3.webp','Cobertura concluída sobre a estrutura'],
- ['obra-vv-placa.webp','Placa da obra com a responsabilidade técnica']
-];
-document.getElementById('og').innerHTML=ob.map(([f,t],i)=>`<button type="button" data-i="${i}"><img src="img/${f}" alt="${t}" loading="lazy"><span>${t}</span></button>`).join('');
-const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbp=document.getElementById('lbp');
-document.getElementById('og').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const [f,t]=ob[+b.dataset.i];lbi.src='img/'+f;lbi.alt=t;lbp.textContent=t;lb.classList.add('on');});
-const closeLb=()=>lb.classList.remove('on');
-document.getElementById('lbx').addEventListener('click',closeLb);
-lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
 }
-
-const vm=document.getElementById('vm'),vmv=document.getElementById('vmv');
-const openVm=(src,poster)=>{vmv.classList.remove('vert');vmv.poster=poster?'img/'+poster:'';vmv.src='img/'+src;vm.classList.add('on');const p=vmv.play();if(p)p.catch(()=>{});};
-document.getElementById('vplay').addEventListener('click',()=>openVm('pergolado-l-video.mp4','pergolado-l.webp'));
-document.getElementById('port').addEventListener('click',e=>{const b=e.target.closest('.pv');if(b)openVm(b.dataset.v,b.dataset.p);});
-vmv.addEventListener('loadedmetadata',()=>vmv.classList.toggle('vert',vmv.videoHeight>vmv.videoWidth));
-const closeVm=()=>{vm.classList.remove('on');vmv.pause();};
-document.getElementById('vmx').addEventListener('click',closeVm);
-vm.addEventListener('click',e=>{if(e.target===vm)closeVm();});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')closeVm();});
 </script>
 </body>
 </html>
