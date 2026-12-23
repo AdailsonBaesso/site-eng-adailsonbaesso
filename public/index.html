@@ -127,7 +127,7 @@ header .btn{min-height:40px;padding:8px 16px;font-size:15px}
 .feat li{display:grid;grid-template-columns:7em 1fr;gap:8px;padding:6px 0;border-top:1px solid #ffffff1f}
 .feat li b{color:var(--red)}.feat li span{color:#e6e6e6}
 .feat .th{display:grid;grid-template-columns:1fr 1fr;gap:8px}.feat .th img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
-@media(max-width:860px){.feat .fx{grid-template-columns:1fr}.feat .fx>.th{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.feat .fx{grid-template-columns:1fr}.feat .fx>.th{grid-column:1;grid-row:auto;grid-template-columns:1fr 1fr;margin-top:20px}}
 .cover{position:relative;display:block;width:100%;padding:0;border:0;border-radius:10px;overflow:hidden;cursor:pointer;background:#000;text-align:left;color:#fff;font:inherit}
 .cover img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .5s}
 .cover:hover img{transform:scale(1.03)}
@@ -145,20 +145,19 @@ header .btn{min-height:40px;padding:8px 16px;font-size:15px}
   <h2>Projetos elaborados</h2>
   <p class="sub">Do modelo calculado à estrutura montada.</p>
   <article class="feat">
-    <video src="img/estadio-loop.mp4" poster="img/estadio.webp" autoplay muted loop playsinline preload="metadata" aria-label="Cobertura metálica para estádio: vista externa do modelo 3D"></video>
+    <video src="img/pergolado-l-loop.mp4" poster="img/pergolado-l.webp" autoplay muted loop playsinline preload="metadata" aria-label="Pergolado metálico em L: montagem peça por peça no modelo 3D"></video>
     <div class="fx">
-      <small>Projeto conceitual autoral</small>
-      <h3>Cobertura metálica para estádio</h3>
-      <p>Estudo de cobertura de grande vão sobre as arquibancadas, com arcos treliçados, treliça espacial e fechamento lateral.</p>
+      <small>Projeto residencial</small>
+      <h3>Pergolado metálico em&nbsp;L</h3>
+      <p>Um pergolado que muda a frente da casa: contorna o quintal, protege a circulação e valoriza a fachada, de dia e à noite.</p>
       <ul>
-        <li><b>Cobertura</b><span>arcos principais treliçados apoiando a cobertura em treliça espacial</span></li>
-        <li><b>Apoios</b><span>torres de pilares com montantes em perfil W e contraventamento</span></li>
-        <li><b>Bases</b><span>placas de base com chumbadores</span></li>
-        <li><b>Fechamento</b><span>fechamento lateral com vão livre de 4 m</span></li>
-        <li><b>Modelagem</b><span>Autodesk Inventor</span></li>
+        <li><b>Estrutura</b><span>tesouras metálicas, tubos e terças, com chapa de acabamento na frente</span></li>
+        <li><b>Por baixo</b><span>forro amadeirado com iluminação embutida</span></li>
+        <li><b>Água</b><span>calha embutida e descida junto à parede</span></li>
+        <li><b>Modelagem</b><span>estrutura e casa em 3D, para ver o resultado antes da obra</span></li>
       </ul>
-      <div class="vbtns"><button type="button" class="vplay" id="vplay">▶ Assistir vídeo (1min30)</button><a class="vlink" href="https://www.instagram.com/p/DhGeW1EBuHe/" target="_blank" rel="noopener">Ver no Instagram</a></div>
-      <div class="th"><img src="img/estadio-estrutura.webp" alt="Estrutura da cobertura sem fechamento" loading="lazy"><img src="img/estadio-trelica.webp" alt="Arco treliçado e treliça espacial vistos da arquibancada" loading="lazy"></div>
+      <div class="vbtns"><button type="button" class="vplay" id="vplay">▶ Assistir vídeo (1min23)</button></div>
+      <div class="th"><img src="img/pergolado-l-frente.webp" alt="Pergolado visto de frente, de dia" loading="lazy"><img src="img/pergolado-l-noite.webp" alt="Pergolado à noite, com forro amadeirado iluminado" loading="lazy"></div>
     </div>
   </article>
   <button class="cover" id="cover" aria-expanded="false" aria-controls="port">
@@ -301,8 +300,8 @@ const svcs=[
 document.getElementById('svcs').innerHTML=svcs.map(([i,t,d])=>`<div class="svc"><svg viewBox="0 0 24 24">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
 
 const port=[
- ['pergolado-l.webp','Pergolado metálico em L','Do projeto 3D à montagem, peça por peça, com forro amadeirado e calha embutida','w','','pergolado-l-video.mp4'],
- ['pergolado-l-noite.webp','Pergolado em L: à noite','Iluminação embutida no forro amadeirado',''],
+ ['estadio.webp','Cobertura metálica para estádio','Estudo conceitual autoral: arcos treliçados e cobertura em treliça espacial','w','https://www.instagram.com/p/DhGeW1EBuHe/','estadio-video.mp4'],
+ ['estadio-estrutura.webp|estadio-trelica.webp','Estádio: estrutura e treliça','Modelo 3D da estrutura sem o fechamento',''],
  ['portal-noite.webp','Portal de Acesso Futurista','Arco de 30 m em treliça espacial e cobertura de 16 × 24 m','w','https://www.instagram.com/p/Dg8fn-KB720/','portal-video.mp4'],
  ['portal-dia.webp|portal-forro.webp','Portal Futurista: dia e forro','Cobertura com claraboia e forro de madeira',''],
  ['obra-9.jpg','Estrutura montada','Pórticos treliçados em obra',''],
@@ -398,7 +397,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
 
 const vm=document.getElementById('vm'),vmv=document.getElementById('vmv');
 const openVm=(src,poster)=>{vmv.classList.remove('vert');vmv.poster=poster?'img/'+poster:'';vmv.src='img/'+src;vm.classList.add('on');const p=vmv.play();if(p)p.catch(()=>{});};
-document.getElementById('vplay').addEventListener('click',()=>openVm('estadio-video.mp4','estadio.webp'));
+document.getElementById('vplay').addEventListener('click',()=>openVm('pergolado-l-video.mp4','pergolado-l.webp'));
 document.getElementById('port').addEventListener('click',e=>{const b=e.target.closest('.pv');if(b)openVm(b.dataset.v,b.dataset.p);});
 vmv.addEventListener('loadedmetadata',()=>vmv.classList.toggle('vert',vmv.videoHeight>vmv.videoWidth));
 const closeVm=()=>{vm.classList.remove('on');vmv.pause();};
