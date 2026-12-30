@@ -320,6 +320,7 @@ document.getElementById('svcs').innerHTML=svcs.map(([i,t,d])=>`<div class="svc">
 const cats=[['todos','Todos'],['galpao','Galpões'],['cob','Coberturas e pergolados'],['torre','Mezaninos, escadas e torres'],['ind','Industrial e içamento'],['res','Residencial'],['conc','Conceituais']];
 const proj=[
  {id:'portal-condominio',t:'Portal de acesso de condomínio',d:'Cobertura treliçada sobre as pistas. Projeto que virou obra.',cat:'cob',tag:'Obra executada',m:[['balanco.webp','Modelo 3D do portal com as pistas'],['galpao.webp','Estrutura: treliças e pilares']]},
+ {id:'concessionaria',t:'Concessionária em estrutura metálica',d:'Estudo autoral: cobertura, mezanino com salas de reunião e climatização no mesmo projeto',cat:'conc cob',tag:'Conceitual',m:[['concessionaria-fachada.webp','Fachada da loja'],['concessionaria-estrutura.webp','Estrutura da cobertura durante a montagem'],['concessionaria-climatizacao.webp','Mezanino e rede de dutos'],['concessionaria-pilar.webp','Pilar em V no estacionamento coberto'],['concessionaria-interior.webp','Salão e salas de reunião no mezanino']],v:['concessionaria-video.mp4','concessionaria-poster.jpg','Vídeo do projeto. Carros 3D: CarConcept, Khronos Group (CC BY 4.0)'],ig:'https://www.instagram.com/reel/Dhi_0mqgHhc/'},
  {id:'mezanino',t:'Mezanino com escada normativa',d:'Guarda-corpo, patamares e vigas treliçadas',cat:'torre',m:[['mezanino.webp','Mezanino, escada e guarda-corpo']],v:['mezanino-reel.mp4','mezanino.webp'],ig:'https://www.instagram.com/p/DhDKe3lhL4z/'},
  {id:'torres',t:'Duas torres: escada e estaiada 60 m',d:'Torre de escada com estrutura do elevador e torre estaiada treliçada',cat:'torre',m:[['torre.webp','Torre de escada com patamares e estrutura do elevador'],['torre-estaiada.webp','Torre estaiada de 60 m, com estais em três direções'],['torres.webp','As duas torres']],v:['torres-video-v2.mp4','torres.webp'],ig:'https://www.instagram.com/p/DhOKoBShw3A/'},
  {id:'galpao-escritorio',t:'Galpão 2 águas com escritório',d:'Fechamento metálico e escritório em dois pisos',cat:'galpao',m:[['galpao45.webp','Galpão com escritório na frente']]},
@@ -415,7 +416,7 @@ const abrir=(o,n)=>{cur=o;$('gt').textContent=o.t;$('gd').textContent=o.d;
  $('gig').hidden=!o.ig;if(o.ig)$('gig').href=o.ig;
  if(!gal.open){gal.showModal();document.documentElement.style.overflow='hidden';history.pushState({gal:1},'');}
  setTab(n||0);};
-const abrirProj=id=>{const p=proj.find(x=>x.id===id);abrir({...p,g:[['',[...(p.v?[[p.v[0],'Vídeo do projeto',p.v[1]]]:[]),...p.m]]]});};
+const abrirProj=id=>{const p=proj.find(x=>x.id===id);abrir({...p,g:[['',[...(p.v?[[p.v[0],p.v[2]||'Vídeo do projeto',p.v[1]]]:[]),...p.m]]]});};
 const fechar=()=>{if(gal.open)gal.close();};
 gal.addEventListener('close',()=>{gv.pause();gv.removeAttribute('src');gv.load();document.documentElement.style.overflow='';if(history.state&&history.state.gal)history.back();});
 addEventListener('popstate',fechar); // botão voltar do celular fecha a janela
